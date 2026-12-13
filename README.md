@@ -67,6 +67,14 @@ lib/
 
 ## Ekran Görüntüleri
 
-| Discover (Ana Sayfa) | Ürün Detayı | Dolu Sepet | Boş Sepet |
+### Temel Uygulama Ekranları
+
+| Discover (Light) | Discover (Dark) | Ürün Detayı | Dolu Sepet | Boş Sepet |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Discover Light](screenshots/homePage_white.png) | ![Discover Dark](screenshots/homePage.png) | ![Product Detail](screenshots/productDetail.png) | ![Cart](screenshots/cart.png) | ![Empty Cart](screenshots/emptyCart.png) |
+
+### Ekstra Özellikler (Favoriler, Arama, Sıralama & Kupon Kodu)
+
+| Favoriler (Dark) | Canlı Arama | Fiyata Göre Sıralama | Kupon İndirimi (`PERSONA10`) |
 | :---: | :---: | :---: | :---: |
-| ![Discover](screenshots/discover.png) | ![Product Detail](screenshots/product_detail.png) | ![Cart Filled](screenshots/cart_filled.png) | ![Cart Empty](screenshots/cart_empty.png) |
+| ![Favorites](screenshots/favourites.png) | ![Search Product](screenshots/searchProduct.png) | ![Sort Low to High](screenshots/priceLowToHigh.png) | ![Applied Discount](screenshots/appliedDiscount.png) |
